@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cruise×Crews｜クルーズ サッカーチーム（新宿・早稲田）</title>
+<meta name="description" content="新宿・早稲田の戸山公園で、毎週火・木の朝7時から活動する学生と社会人のサッカーチーム「クルーズ（Cruise×Crews）」。初心者〜中級者歓迎、入会金・年会費なし。">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="favicon-180.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Zen+Kaku+Gothic+New:wght@400;500;700;900&amp;display=swap">
+<style>
+body{margin:0;background:#ffffff}
+a{color:#0b3a5b}a:hover{color:#d42a36}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+button:focus-visible,a:focus-visible{outline:3px solid #d42a36;outline-offset:3px}
+@media(max-width:760px){.gnav{display:none!important}.flip{flex-direction:column!important}.flip>*{width:100%!important;flex:none!important}}
+@keyframes heroRise{0%{opacity:0;transform:translateX(-50%) translateY(90px) scale(.86)}60%{opacity:1}100%{opacity:1;transform:translateX(-50%) translateY(0) scale(1)}}
+@keyframes ccUp{0%{opacity:0;transform:translateY(40%);filter:blur(8px)}100%{opacity:1;transform:none;filter:none}}
+@keyframes fadeIn{0%{opacity:0}100%{opacity:1}}
+@keyframes bob{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,6px)}}
+@keyframes rv{from{opacity:0;transform:translateY(48px)}to{opacity:1;transform:none}}
+.hero-img{animation:heroRise 1.6s cubic-bezier(.2,.8,.2,1) 1.3s both}
+.cc{animation:ccUp 1s cubic-bezier(.2,.8,.2,1) 2.10s both}
+.sun{animation:fadeIn 2.4s ease-out 1.3s both}
+.cue{animation:fadeIn .6s ease-out 3.2s both,bob 2s ease-in-out 3.8s infinite}
+@supports (animation-timeline: view()){.rv{animation:rv linear both;animation-timeline:view();animation-range:entry 0% entry 45%}}
+.bt{transition:transform .2s ease,box-shadow .2s ease}.bt:hover{transform:translateY(-2px)}.bt:active{transform:translateY(1px)}
+.ic{transition:transform .3s ease}
+@keyframes fl{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-16px) rotate(4deg)}}.fl{animation:fl 9s ease-in-out infinite}.fl2{animation:fl 11s ease-in-out -3s infinite}
+@keyframes cinL{from{opacity:0;transform:translateX(-60%)}to{opacity:1;transform:none}}
+@keyframes cinR{from{opacity:0;transform:translateX(60%)}to{opacity:1;transform:none}}
+@keyframes cinU{from{opacity:0;transform:translateY(70%) scale(.9)}to{opacity:1;transform:none}}.cin-u{animation:cinU 2s cubic-bezier(.2,.8,.2,1) 2.20s both}
+.cin-l{animation:cinL 1.8s cubic-bezier(.2,.8,.2,1) 1.50s both}.cin-r{animation:cinR 1.8s cubic-bezier(.2,.8,.2,1) 1.65s both}.cin-l2{animation:cinL 2.2s cubic-bezier(.2,.8,.2,1) 1.80s both}.cin-r2{animation:cinR 2.2s cubic-bezier(.2,.8,.2,1) 1.90s both}
+.loader{animation:lout .5s ease 1.3s forwards}@keyframes lout{to{opacity:0;visibility:hidden}}
+@keyframes lb{0%,100%{transform:translateY(-34px)}50%{transform:translateY(0)}}.lball{animation:lb .6s cubic-bezier(.5,0,.5,1) infinite}@keyframes ls{0%,100%{transform:scaleX(.55);opacity:.5}50%{transform:scaleX(1);opacity:1}}.lshadow{animation:ls .6s cubic-bezier(.5,0,.5,1) infinite}
+@keyframes sp{to{transform:rotate(360deg)}}.spin-fast{animation:sp .9s linear infinite}.spin{animation:sp 6s linear infinite}@keyframes bn{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}.bounce{animation:bn 1.8s ease-in-out infinite}
+@keyframes kk{0%,70%,100%{transform:rotate(0)}80%{transform:rotate(-12deg) translateX(-4px)}88%{transform:rotate(6deg) translateX(6px)}}.kick{animation:kk 3.2s ease-in-out infinite;transform-origin:70% 80%}
+@keyframes fx{from{left:-14%}to{left:100%}}.flyx{animation:fx 22s cubic-bezier(.45,.05,.55,.95) infinite alternate}
+@keyframes fy{0%{transform:translateY(0)}35%{transform:translateY(46px)}70%{transform:translateY(14px)}100%{transform:translateY(60px)}}.flyy{animation:fy 7.3s ease-in-out infinite alternate}
+@keyframes turnk{0%,49.99%{transform:scaleX(1)}50%,100%{transform:scaleX(-1)}}.turn{animation:turnk 44s linear infinite}
+@keyframes bk{0%{transform:rotate(-5deg)}100%{transform:rotate(6deg)}}.bank{animation:bk 3.65s ease-in-out infinite alternate}
+@keyframes snap{0%,82%,100%{transform:rotate(-4deg) translateY(0)}86%{transform:rotate(-1deg) translateY(-6px) scale(1.06);filter:drop-shadow(0 10px 10px rgba(11,58,91,0.18)) brightness(1.25)}90%{transform:rotate(-4deg)}}.snap{animation:snap 4s ease-in-out infinite}
+@keyframes plane{0%{transform:translate(-60px,50px) rotate(-6deg);opacity:0}15%{opacity:1}60%{transform:translate(10px,-6px) rotate(2deg)}85%{transform:translate(40px,-30px) rotate(-2deg);opacity:1}100%{transform:translate(90px,-70px) rotate(-8deg);opacity:0}}.plane{animation:plane 6s ease-in-out infinite}
+@keyframes pin{from{opacity:0;transform:translateX(-50%) translateY(40px) scale(.92)}to{opacity:1;transform:translateX(-50%)}}.posein{animation:pin .9s cubic-bezier(.2,.8,.2,1) both}
+@keyframes ci{from{opacity:0;transform:translateX(-50%) translateY(40px) scale(.85)}to{opacity:1;transform:translateX(-50%)}}.castin{animation:ci .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes idle{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}.idle{animation:idle 2.8s ease-in-out infinite}.stage:hover .idle{animation-duration:.6s}
+@keyframes kb{0%,100%{transform:translateY(0) rotate(0)}40%{transform:translateY(-26px) rotate(180deg)}60%{transform:translateY(-26px) rotate(220deg)}}.kickball{animation:kb 2.4s ease-in-out infinite}
+@keyframes pr{from{transform:translateX(0)}to{transform:translateX(-50%)}}.parade{animation:pr 60s linear infinite}.mq:hover .parade{animation-play-state:paused}
+@keyframes wk{0%,100%{transform:translateY(0) rotate(-1.5deg)}50%{transform:translateY(-7px) rotate(1.5deg)}}.walk{animation:wk .9s ease-in-out infinite;transform-origin:50% 100%}
+.sprite{background:url(img/eagle_sprite.webp) 0 0 / 600% 100% no-repeat;animation:flap .75s steps(6) infinite}@keyframes flap{from{background-position:0 0}to{background-position:120% 0}}
+@keyframes soar{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-8px) rotate(2deg)}}.soar{animation:soar 2.4s ease-in-out infinite}
+@keyframes flt{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}.float{animation:flt 5s ease-in-out infinite}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}.track{animation:mq 48s linear infinite}.track.rev{animation-direction:reverse;animation-duration:56s}.mq:hover .track{animation-play-state:paused}
+@keyframes dr{0%,100%{transform:translateX(0)}50%{transform:translateX(28px)}}.drift{animation:dr 14s ease-in-out infinite}.drift2{animation:dr 18s ease-in-out -6s infinite reverse}
+@keyframes fall{0%{transform:translate(0,-140px) rotate(-20deg);opacity:0}10%{opacity:1}100%{transform:translate(60px,640px) rotate(40deg);opacity:0}}.fall{animation:fall 11s linear infinite}.fall2{animation:fall 14s linear -5s infinite}.fall3{animation:fall 9s linear -2s infinite}
+@supports (animation-timeline: scroll()){.posein{animation:pin linear both;animation-timeline:view();animation-range:entry 10% entry 90%}
+@keyframes pl{to{transform:translate(-30%,-40%)}}@keyframes pr{to{transform:translate(30%,-40%)}}@keyframes hc{to{opacity:0;transform:translateY(-60px) scale(.94)}}@keyframes pg{to{transform:scaleX(1)}}
+.pxl{animation:pl linear both;animation-timeline:scroll(root);animation-range:0 90vh}.pxr{animation:pr linear both;animation-timeline:scroll(root);animation-range:0 90vh}.prog{animation:pg linear both;animation-timeline:scroll(root)}@keyframes fb{from{opacity:0;transform:translateY(30px);pointer-events:none}to{opacity:1;transform:none}}.fab{animation:fb linear both;animation-timeline:scroll(root);animation-range:60vh 90vh}@keyframes pd{to{transform:translateY(40%) scale(1.25);opacity:.4}}.pxd{animation:pd linear both;animation-timeline:scroll(root);animation-range:0 80vh}
+
+@keyframes sh{from{transform:translate(30%,120px) rotate(10deg)}to{transform:translate(-120vw,-260px) rotate(-12deg)}}.shoot{animation:sh linear both;animation-timeline:view();animation-range:cover 30% cover 100%}
+@keyframes wp{from{clip-path:inset(0 100% 0 0 round 20px)}to{clip-path:inset(0 0 0 0 round 20px)}}.wipe{animation:wp linear both;animation-timeline:view();animation-range:entry 0% entry 100%}
+@keyframes po{from{opacity:0;transform:translateY(60px) rotate(-8deg) scale(.8)}to{opacity:1;transform:none}}.pop{animation:po linear both;animation-timeline:view();animation-range:entry 30% entry 100%}
+@keyframes sl{from{transform:translateX(18%)}to{transform:translateX(-18%)}}.slide{animation:sl linear both;animation-timeline:view()}
+@keyframes gi{from{opacity:0;transform:translateY(50px) scale(.92)}to{opacity:1;transform:none}}.gi{animation:gi linear both;animation-timeline:view();animation-range:entry 0% entry 80%}
+@keyframes zo{from{transform:scale(1.25)}to{transform:scale(1)}}.zoom{animation:zo linear both;animation-timeline:view();animation-range:entry 0% entry 100%}
+@keyframes cd{from{opacity:0;transform:perspective(600px) rotateX(35deg) translateY(40px)}to{opacity:1;transform:none}}.card{animation:cd linear both;animation-timeline:view();animation-range:entry 0% entry 90%}
+@keyframes se{from{background-position:center 0%}to{background-position:center 100%}}.sea{animation:se linear both;animation-timeline:view()}}
+@media(prefers-reduced-motion:reduce){.posein,.castin,.idle,.kickball,.parade,.walk,.snap,.plane,.flyx,.flyy,.turn,.bank{animation:none!important}.loader{display:none!important}.lball,.lshadow,.spin-fast,.spin,.bounce,.kick,.sprite,.fly,.soar,.float,.track,.hero-img,.cc,.sun,.cue,.rv,.fl,.fl2,.cin-l,.cin-r,.cin-l2,.cin-r2,.drift,.drift2,.fall,.fall2,.fall3,.pxl,.pxr,.pxd,.cin-u,.prog,.glide,.shoot,.wipe,.pop,.slide,.gi,.zoom,.card,.sea{animation:none!important}.fall,.fall2,.fall3{display:none}.mq{overflow-x:auto!important}}
+
+</style>
+
+<style>.ready .loader{display:none!important}.ready .hero-img,.ready .cc,.ready .sun,.ready .cin-l,.ready .cin-r,.ready .cin-l2,.ready .cin-r2,.ready .cin-u,.ready .castin{animation-delay:0s!important;animation-duration:0s!important}</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+(function(){
+const root=document.getElementById('app');
+let HS=[];
+function E(v){if(v===undefined||v===null||v===false)return '';return String(v).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+function G(s,p){const ks=p.split('.');let v=s[ks[0]];for(let i=1;i<ks.length;i++){if(v==null)return undefined;v=v[ks[i]];}return v;}
+function A(v){return Array.isArray(v)?v:[];}
+function X(s,o){return Object.assign(Object.create(s),o);}
+function H(f){HS.push(f);return HS.length-1;}
+class Base{constructor(){this.props={};this.state={};}setState(o){Object.assign(this.state,typeof o==='function'?o(this.state):o);draw();}}
+
+class Component extends Base {
+  constructor(p) { super(p); this.state = { open: {}, diffs: false, venues: false, tab: 0, faq: -1, photo: -1 }; }
+  flip(k) { const o = { ...this.state.open }; o[k] = !o[k]; this.setState({ open: o }); }
+  renderVals() {
+    const B = 'img/';
+    const blockData = [
+      { key: 'morning', pose: 'img/pose_morning.webp', poseAlt: 'ボールをドリブルして朝練を走るメンバー（イラスト）', castRaw: [[9,'30%','16%','70%',2],[1,'52%','8%','78%',4],[15,'74%','16%','70%',2]], hasBall: true, ballX: '62%', no: '01', word: 'MORNING', title: '朝7時、戸山公園', lead: '火・木の朝7〜9時。授業やバイトの前に。', img1: 'img/scene_s1.webp', alt1: '朝のグラウンドでミニゲームをするメンバー（イラスト）', img2: 'img/scene_s1crop.webp', alt2: 'ボールを追うメンバー（イラスト）', btn: '活動詳細',
+        details: [ { h: '平日朝練：毎週 火・木 7:00〜9:00', t: '戸山公園（早稲田駅近く）。参加費は無料です。' }, { h: '週末：土日・祝日', t: 'グラウンドの確保状況で日時が変わります。グラウンド代300円。' } ] },
+      { key: 'crews', pose: 'img/pose_crews.webp', poseAlt: 'ハイタッチする学生と社会人のメンバー（イラスト）', castRaw: [[5,'16%','18%','64%',1],[10,'36%','10%','72%',3],[12,'58%','6%','76%',5],[14,'80%','14%','68%',2],[18,'47%','24%','60%',0]], hasBall: false, ballX: '50%', no: '02', word: 'CREWS', title: '学生と社会人が、同じピッチに。', lead: 'メンバーは約30名、学生と社会人がほぼ半々。早稲田大の現役生・OBが中心で、留学生もいます。', img1: 'img/scene_s3.webp', alt1: '肩を組んで笑う学生と社会人のメンバー（イラスト）', img2: 'img/scene_s4.webp', alt2: '試合前に握手するメンバー（イラスト）', btn: 'どんな人がいる？',
+        details: [ { h: '学生', t: '高校生・大学生（早稲田大をはじめ都内の大学）・留学生。' }, { h: '社会人', t: '経営、商社、コンサル、通信、教員、フリーランスなど。キャリアや就活の相談も。' }, { h: '国際交流', t: '留学生や留学経験者が多く、自然と世界が広がります。' } ] },
+      { key: 'peace', pose: 'img/pose_peace.webp', poseAlt: '肩を組んで円陣を組むメンバー（イラスト）', castRaw: [[4,'22%','14%','70%',2],[8,'40%','22%','62%',1],[17,'60%','22%','62%',1],[20,'78%','14%','70%',2],[6,'50%','4%','76%',4]], hasBall: true, ballX: '34%', no: '03', word: 'PEACE', title: '勝ち負けより、「平和サッカー」。', lead: '上手い・下手より、仲間の価値観を大切に、ボールに全力で向かう姿勢を大事にしています。', img1: 'img/scene_s2.webp', alt1: 'ゴール前での集合写真（イラスト）', img2: 'img/scene_s5.webp', alt2: '円陣を組むメンバー（イラスト）', btn: '大切にしている4つのこと',
+        details: [ { h: 'Change　変わる', t: '新しい自分へ生まれ変わる。' }, { h: 'Realize　気づく', t: '理解を深め、生活のレベルを上げる。' }, { h: 'Encourage　励まし合う', t: 'お互いを鼓舞し、刺激し合う。' }, { h: 'Win　勝つ', t: 'チームで一つになり勝利をつかむ。' } ] }
+    ];
+    const CH = ["", "c01.webp", "c02.webp", "c03.webp", "c04.webp", "c05.webp", "c06.webp", "c07.webp", "c08.webp", "c09.webp", "c10.webp", "c11.webp", "c12.webp", "c13.webp", "c14.webp", "c15.webp", "c16.webp", "c17.webp", "c18.webp", "c19.webp", "c20.webp"];
+    const blocks = blockData.map((b, i) => { const open = !!this.state.open[b.key]; return { ...b, cast: (b.castRaw || []).map((c, j) => ({ src: 'img/' + CH[c[0]], x: c[1], y: c[2], h: c[3], z: c[4], d: (j * 0.12) + 's', d2: (-j * 0.7) + 's' })), hasIcon: i === 0, iconImg: 'img/island.webp', dir: i % 2 ? 'row-reverse' : 'row', open, openStr: open ? 'true' : 'false', icon: open ? 'M7 12 H17' : 'M12 7 V17 M7 12 H17', toggle: () => this.flip(b.key) }; });
+    const ph = [
+      ['scene_s1.webp', '朝練のミニゲーム'], ['scene_s2.webp', '練習後の集合写真'], ['scene_s3.webp', '学生と社会人'],
+      ['scene_s4.webp', '試合前のあいさつ'], ['scene_s5.webp', '練習前の円陣'], ['scene_s1crop.webp', 'ボールを追って']
+    ];
+    const tags = ['MORNING', 'TEAM', 'CREWS', 'MATCH', 'PEACE', 'PLAY'];
+    const photos = ph.map(([id, cap], i) => ({ src: B + id, cap, tag: tags[i], open: () => this.setState({ photo: i }) }));
+    const rA = [0, 1, 2].map(i => photos[i]), rB = [3, 4, 5].map(i => photos[i]);
+    const rowA2 = rA.concat(rA, rA), rowB2 = rB.concat(rB, rB);
+    const rowA = rowA2.concat(rowA2), rowB = rowB2.concat(rowB2);
+    const n = photos.length, pi = this.state.photo;
+    const lb = { show: pi >= 0, src: pi >= 0 ? photos[pi].src : '', cap: pi >= 0 ? photos[pi].cap : '',
+      close: () => this.setState({ photo: -1 }), prev: () => this.setState({ photo: (pi - 1 + n) % n }), next: () => this.setState({ photo: (pi + 1) % n }) };
+    const diffs = [
+      { big: '7:00', title: '朝活だから両立できる', text: '授業・バイト・ほかのサークルと時間がかぶりません。' },
+      { big: '¥0', title: '入会金・年会費なし', text: '朝練は無料、週末もグラウンド代300円だけ。' },
+      { big: 'PEACE', title: '初心者も歓迎', text: '初心者〜中級者向け。ノルマなしで自分のペースで。' }
+    ];
+    const faqList = [
+      { q: '未経験・初心者でも参加できますか？', a: '初心者〜中級者向けのチームです（高校・大学のサッカー部出身者も所属）。上手い・下手より、ボールに全力で向かう姿勢を大切にしています。' },
+      { q: 'お金はかかりますか？', a: '入会金・年会費はありません。平日の朝練は無料、週末練習はグラウンド代として300円です。' },
+      { q: '毎回参加しないといけませんか？', a: '参加は自由で、最低参加回数のノルマはありません。' },
+      { q: 'どんな年齢の人が多いですか？', a: '高校生・大学生から社会人まで在籍しています。募集は16〜25歳の男性が中心です。' },
+      { q: '参加するにはどうすればいいですか？', a: 'InstagramのDMでご連絡ください。最新の日程もInstagramでお知らせしています。' }
+    ];
+    const faqs = faqList.map((f, i) => { const open = this.state.faq === i; return { ...f, open, openStr: open ? 'true' : 'false', icon: open ? 'M7 12 H17' : 'M12 7 V17 M7 12 H17', toggle: () => this.setState({ faq: open ? -1 : i }) }; });
+    const d = this.state.diffs, v = this.state.venues;
+    const order = [1, 9, 4, 12, 5, 16, 8, 2, 14, 10, 3, 18, 7, 15, 11, 20, 6, 13, 17, 19];
+    const one = order.map((n, j) => ({ src: 'img/' + CH[n], d: (-j * 0.23) + 's' }));
+    const parade = one.concat(one);
+    return { blocks, photos, parade, lb, diffs, faqs,
+      diffsOpen: d, diffsOpenStr: d ? 'true' : 'false', diffsIcon: d ? 'M7 12 H17' : 'M12 7 V17 M7 12 H17', diffsBtn: d ? '閉じる' : '3つの違いを見る', toggleDiffs: () => this.setState({ diffs: !d }),
+      venuesOpen: v, venuesOpenStr: v ? 'true' : 'false', venuesIcon: v ? 'M7 12 H17' : 'M12 7 V17 M7 12 H17', toggleVenues: () => this.setState({ venues: !v }) };
+  }
+}
+
+const comp=new Component({});
+function draw(){
+  const ae=document.activeElement;let fi=-1;if(ae&&ae.dataset&&ae.dataset.h!==undefined){fi=[...root.querySelectorAll('[data-h]')].indexOf(ae);}
+  HS=[];const s0=comp.renderVals();root.innerHTML=`
+<div style="font-family: 'Zen Kaku Gothic New', sans-serif; color: #0b3a5b; background: #ffffff; font-size: 16px; line-height: 1.8; overflow-x: clip">
+
+<div class="loader" role="status" aria-label="読み込み中" style="position: fixed; inset: 0; z-index: 100; background: #83e0fd; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; pointer-events: none">
+<div class="lball" style="width: 72px"><img class="spin-fast" src="img/ball1.webp" alt="" style="display: block; width: 100%; height: auto"></div>
+<div class="lshadow" style="width: 56px; height: 10px; border-radius: 50%; background: rgba(11,58,91,0.22)"></div>
+<p style="margin: 6px 0 0; font-family: Anton, sans-serif; font-size: 14px; letter-spacing: 0.3em; color: #0b3a5b">LOADING</p>
+</div>
+<!-- HEADER -->
+<header style="position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,0.92); backdrop-filter: blur(8px); padding: 6px max(3vw,12px); display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 56px; border-bottom: 1px solid #e3eef4">
+<a href="#top" style="display: flex; align-items: center; gap: 8px; text-decoration: none; color: #0b3a5b; flex: none">
+<img src="img/icon.jpg" alt="クルーズのロゴ" style="width: 36px; height: 36px; border-radius: 50%; object-fit: cover">
+<span style="font-family: Anton, sans-serif; font-size: 19px; letter-spacing: 0.02em; line-height: 1">CRUISE×CREWS</span>
+</a>
+<nav class="gnav" style="display: flex; gap: 22px; font-size: 14px; font-weight: 700; white-space: nowrap">
+<a href="#about" style="text-decoration: none; padding: 8px 0">クルーズについて</a>
+<a href="#access" style="text-decoration: none; padding: 8px 0">アクセス</a>
+<a href="#faq" style="text-decoration: none; padding: 8px 0">よくある質問</a>
+</nav>
+<a class="bt" href="#join" style="background: linear-gradient(135deg, #e24350, #c21f2c); color: #ffffff; text-decoration: none; font-weight: 700; font-size: 14px; padding: 0 18px; border-radius: 999px; height: 40px; display: inline-flex; align-items: center; flex: none; box-shadow: 0 6px 14px rgba(212,42,54,0.3)">参加する</a>
+<div class="prog" aria-hidden="true" style="position: absolute; left: 0; right: 0; bottom: -1px; height: 3px; background: linear-gradient(90deg, #86e2fd, #e8b84a); transform-origin: 0 50%; transform: scaleX(0)"></div>
+</header>
+
+<!-- FIRST VIEW: catch copy only -->
+<section id="top" style="position: relative; background: #83e0fd; overflow: hidden">
+<div class="sun" style="position: absolute; top: -18vw; right: -10vw; width: 60vw; height: 60vw; border-radius: 50%; background: radial-gradient(circle, rgba(255,246,214,0.95) 0%, rgba(255,231,170,0.45) 35%, rgba(134,226,253,0) 70%); pointer-events: none"></div>
+<h1 class="cc hcopy" style="position: relative; z-index: 2; margin: clamp(32px,6vw,80px) 0 0; padding: 0 12px; text-align: center; white-space: nowrap; font-weight: 900; font-size: clamp(32px,7.2vw,104px); line-height: 1.1; letter-spacing: 0.04em; color: #0b3a5b">最高の自分に挑戦</h1>
+<img class="hero-img" src="img/hero_block.jpg" alt="戸山公園の多目的運動広場でサッカーをするメンバーと、隣の早稲田大学戸山キャンパス、箱根山、戸山ハイツのイラスト" style="-webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 22%); mask-image: linear-gradient(180deg, transparent 0%, #000 22%); position: relative; z-index: 1; display: block; width: min(1500px, 118%); max-width: none; margin: clamp(-60px,-4vw,-8px) 0 clamp(40px,5vw,80px) 50%; transform: translateX(-50%)">
+
+<div class="pxl" aria-hidden="true" style="position: absolute; z-index: 0; left: 8%; top: 8%; width: 9%; pointer-events: none"><img class="cin-l2 drift" src="img/cloud_5.webp" alt="" style="display: block; width: 100%; opacity: 0.9"></div>
+<div class="pxr" aria-hidden="true" style="position: absolute; z-index: 0; right: 10%; top: 6%; width: 8%; pointer-events: none"><img class="cin-r2 drift2" src="img/cloud_6.webp" alt="" style="display: block; width: 100%; opacity: 0.9"></div>
+<div class="pxl" aria-hidden="true" style="position: absolute; z-index: 0; left: 2%; top: 32%; width: 12%; pointer-events: none"><img class="cin-l2" src="img/cloud_3.webp" alt="" style="display: block; width: 100%"></div>
+<div class="pxr" aria-hidden="true" style="position: absolute; z-index: 0; right: 3%; top: 26%; width: 12%; pointer-events: none"><img class="cin-r2" src="img/cloud_4.webp" alt="" style="display: block; width: 100%"></div>
+<div class="pxl" aria-hidden="true" style="position: absolute; z-index: 3; left: -5%; bottom: 2%; width: 36%; pointer-events: none"><img class="cin-l" src="img/cloud_0.webp" alt="" style="display: block; width: 100%"></div>
+<div class="pxr" aria-hidden="true" style="position: absolute; z-index: 3; right: -5%; bottom: 4%; width: 32%; pointer-events: none"><img class="cin-r" src="img/cloud_1.webp" alt="" style="display: block; width: 100%"></div>
+<div class="pxd" aria-hidden="true" style="position: absolute; z-index: 3; left: 30%; bottom: 3%; width: 40%; pointer-events: none"><img class="cin-u" src="img/cloud_2.webp" alt="" style="display: block; width: 100%"></div>
+<div aria-hidden="true" style="position: absolute; z-index: 2; left: 0; right: 0; bottom: 0; height: 18%; background: linear-gradient(180deg, rgba(255,255,255,0) 0%, #ffffff 95%); pointer-events: none"></div>
+<a href="#about" class="cue" style="position: absolute; z-index: 4; left: 50%; bottom: clamp(16px,3vw,48px); color: #0b3a5b; text-decoration: none; font-family: Anton, sans-serif; font-size: 13px; letter-spacing: 0.18em; display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 8px">SCROLL<svg width="14" height="20" viewBox="0 0 14 20" aria-hidden="true"><path d="M7 1 V17 M2 12 L7 17 L12 12" stroke="#0b3a5b" stroke-width="2" fill="none"></path></svg></a>
+</section>
+
+<!-- THREE THINGS -->
+<section id="about" style="position: relative; overflow: hidden; padding: clamp(170px,15vw,220px) max(5vw,16px) clamp(64px,8vw,120px); background: #ffffff">
+<div class="flyx" aria-hidden="true" style="position: absolute; z-index: 0; left: 0; top: clamp(10px,2vw,28px); width: clamp(90px,9vw,130px); pointer-events: none"><div class="flyy"><div class="turn"><div class="bank"><div class="sprite" style="width: 100%; aspect-ratio: 320 / 223; filter: drop-shadow(0 8px 8px rgba(11,58,91,0.16))"></div></div></div></div></div>
+<div style="position: relative; z-index: 1; max-width: 1160px; margin: 0 auto; display: flex; flex-direction: column; gap: clamp(72px,9vw,128px)">
+${A(G(s0,"blocks")).map((v,i)=>{const s1=X(s0,{b:v,$index:i});return `
+<article class="rv flip" style="position: relative; display: flex; flex-direction: ${E(G(s1,"b.dir"))}; gap: clamp(28px,4vw,64px); align-items: center">
+<div class="stage" style="flex: 1 1 52%; position: relative; height: clamp(280px,30vw,400px)">
+<div aria-hidden="true" style="position: absolute; left: 4%; right: 4%; bottom: 0; height: 34%; border-radius: 50%; background: radial-gradient(ellipse at 50% 40%, #f6e6c2 0%, #ecd7a8 55%, rgba(236,215,168,0) 72%)"></div>
+<div aria-hidden="true" style="position: absolute; left: 18%; right: 18%; bottom: 9%; height: 16%; border-radius: 50%; border: 2px solid rgba(255,255,255,0.85)"></div>
+<img class="posein" src="${E(G(s1,"b.pose"))}" alt="${E(G(s1,"b.poseAlt"))}" style="position: absolute; left: 50%; bottom: 4%; width: 96%; height: auto; max-height: 100%; object-fit: contain; object-position: bottom; transform: translateX(-50%); filter: drop-shadow(0 14px 14px rgba(11,58,91,0.16))">
+</div>
+<div style="flex: 1 1 48%">
+<div class="slide" aria-hidden="true" style="font-family: Anton, sans-serif; font-size: clamp(56px,8vw,112px); line-height: 0.9; color: #e3f5fd; letter-spacing: 0.02em; margin: 0 0 -0.35em; white-space: nowrap">${E(G(s1,"b.word"))}</div>
+<p style="position: relative; margin: 0 0 10px; font-family: Anton, sans-serif; font-size: 15px; letter-spacing: 0.16em; color: #3d8fc4">${E(G(s1,"b.no"))}</p>
+<div style="display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin: 0 0 16px"><h2 style="margin: 0; font-size: clamp(26px,3vw,38px); line-height: 1.35; font-weight: 900; text-wrap: balance">${E(G(s1,"b.title"))}</h2>${G(s1,"b.hasIcon")?`<img class="float" src="${E(G(s1,"b.iconImg"))}" alt="戸山公園のジオラマ" style="display: block; width: clamp(96px,10vw,140px); height: auto; filter: drop-shadow(0 8px 10px rgba(11,58,91,0.18))">`:""}</div>
+<p style="margin: 0 0 20px; font-size: 16px; color: #2c4a60">${E(G(s1,"b.lead"))}</p>
+<button type="button" class="bt" data-h="${H(G(s1,"b.toggle"))}" aria-expanded="${E(G(s1,"b.openStr"))}" style="font: inherit; font-weight: 700; font-size: 15px; color: #0b3a5b; background: #ffffff; border: 1px solid #0b3a5b; border-radius: 999px; padding: 0 6px 0 22px; min-height: 50px; cursor: pointer; display: inline-flex; align-items: center; gap: 16px; letter-spacing: 0.04em">${E(G(s1,"b.btn"))}<svg class="ic" width="38" height="38" viewBox="0 0 24 24" aria-hidden="true" style="flex: none"><circle cx="12" cy="12" r="11" fill="#0b3a5b" stroke="#0b3a5b" stroke-width="1"></circle><path d="${E(G(s1,"b.icon"))}" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"></path></svg></button>
+${G(s1,"b.open")?`
+<ul style="margin: 18px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px">
+${A(G(s1,"b.details")).map((v,i)=>{const s2=X(s1,{d:v,$index:i});return `
+<li style="background: #f2fbff; border: 1px solid #c9eefd; border-radius: 12px; padding: 12px 16px; font-size: 15px"><b style="display: block; color: #0b3a5b">${E(G(s2,"d.h"))}</b><span style="color: #2c4a60">${E(G(s2,"d.t"))}</span></li>
+`}).join("")}
+</ul>
+`:""}
+</div>
+</article>
+`}).join("")}
+</div>
+</section>
+
+<!-- FRESHERS -->
+<section style="position: relative; overflow: hidden; background: linear-gradient(180deg, #c9eefd 0%, #ffffff 40%); padding: clamp(64px,8vw,112px) max(5vw,16px)">
+<div class="rv" style="position: relative; z-index: 1; max-width: 860px; margin: 0 auto; text-align: center">
+<p style="margin: 0 0 14px; display: inline-block; background: #d42a36; color: #ffffff; font-weight: 700; font-size: 14px; border-radius: 999px; padding: 4px 16px">2027年春入学の新入生へ</p>
+<h2 style="margin: 0 0 14px; font-size: clamp(26px,3vw,38px); line-height: 1.35; font-weight: 900; text-wrap: balance">サークル選びで迷ったら、<br>朝の戸山公園へ。</h2>
+<p style="margin: 0 0 22px; color: #2c4a60">サッカー・フットサルのサークルはたくさん。クルーズならではの違いは3つあります。</p>
+<button type="button" class="bt" data-h="${H(G(s0,"toggleDiffs"))}" aria-expanded="${E(G(s0,"diffsOpenStr"))}" style="font: inherit; font-weight: 700; color: #ffffff; background: linear-gradient(135deg, #17507a, #0b3a5b); border: 0; border-radius: 999px; padding: 0 8px 0 26px; min-height: 52px; cursor: pointer; display: inline-flex; align-items: center; gap: 14px; box-shadow: 0 10px 24px rgba(11,58,91,0.28)">${E(G(s0,"diffsBtn"))}<svg class="ic" width="38" height="38" viewBox="0 0 24 24" aria-hidden="true" style="flex: none"><circle cx="12" cy="12" r="11" fill="none" stroke="#e8b84a" stroke-width="1"></circle><path d="${E(G(s0,"diffsIcon"))}" stroke="#e8b84a" stroke-width="1.6" stroke-linecap="round"></path></svg></button>
+</div>
+${G(s0,"diffsOpen")?`
+<div style="max-width: 1160px; margin: 32px auto 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; max-width: 900px">
+${A(G(s0,"diffs")).map((v,i)=>{const s1=X(s0,{d:v,$index:i});return `
+<div class="card" style="position: relative; z-index: 1; background: #ffffff; border: 2px solid #c9eefd; border-radius: 20px; padding: 22px; box-shadow: 0 10px 24px rgba(61,143,196,0.14)">
+<div style="font-family: Anton, sans-serif; font-size: 32px; line-height: 1; color: #3d8fc4; white-space: nowrap">${E(G(s1,"d.big"))}</div>
+<div style="font-weight: 900; font-size: 17px; margin: 10px 0 4px">${E(G(s1,"d.title"))}</div>
+<div style="font-size: 14px; color: #2c4a60; line-height: 1.7">${E(G(s1,"d.text"))}</div>
+</div>
+`}).join("")}
+</div>
+`:""}
+</section>
+
+<!-- ACCESS -->
+<section id="access" style="padding: clamp(64px,8vw,112px) max(5vw,16px)">
+<div class="rv flip" style="max-width: 1160px; margin: 0 auto; display: flex; gap: clamp(28px,4vw,56px); align-items: center">
+<div style="flex: 1 1 50%; width: 50%"><img class="float" src="img/island.webp" alt="戸山公園と多目的運動広場のジオラマ" style="display: block; width: 100%; height: auto; filter: drop-shadow(0 24px 24px rgba(11,58,91,0.18))"></div>
+<div style="flex: 1 1 50%">
+<p style="margin: 0 0 6px; font-family: Anton, sans-serif; font-size: 15px; letter-spacing: 0.18em; color: #3d8fc4">ACCESS</p>
+<h2 style="margin: 0 0 14px; font-size: clamp(26px,3vw,36px); font-weight: 900">戸山公園 多目的運動広場</h2>
+<p style="margin: 0 0 6px">〒162-0052 東京都新宿区戸山3-2（戸山公園 箱根山地区）</p>
+<p style="margin: 0 0 18px; color: #2c4a60">東京メトロ東西線「早稲田」徒歩10分／副都心線「西早稲田」徒歩8分。早稲田大学 戸山キャンパスのすぐ隣です。</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<a class="bt" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%88%B8%E5%B1%B1%E5%85%AC%E5%9C%92%E5%A4%9A%E7%9B%AE%E7%9A%84%E9%81%8B%E5%8B%95%E5%BA%83%E5%A0%B4" style="background: linear-gradient(135deg, #17507a, #0b3a5b); color: #ffffff; text-decoration: none; font-weight: 700; border-radius: 999px; padding: 0 8px 0 22px; min-height: 48px; display: inline-flex; align-items: center; gap: 12px; box-shadow: 0 10px 24px rgba(11,58,91,0.25)">Googleマップで開く<svg width="38" height="38" viewBox="0 0 24 24" aria-hidden="true" style="flex: none"><circle cx="12" cy="12" r="11" fill="none" stroke="#ffffff" stroke-opacity="0.7" stroke-width="1"></circle><path d="M7 12 H17 M13 8 L17 12 L13 16" stroke="#ffffff" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
+<button type="button" class="bt" data-h="${H(G(s0,"toggleVenues"))}" aria-expanded="${E(G(s0,"venuesOpenStr"))}" style="font: inherit; font-weight: 700; color: #0b3a5b; background: #ffffff; border: 1px solid #0b3a5b; border-radius: 999px; padding: 0 6px 0 20px; min-height: 50px; cursor: pointer; display: inline-flex; align-items: center; gap: 14px; letter-spacing: 0.04em">週末の会場<svg class="ic" width="38" height="38" viewBox="0 0 24 24" aria-hidden="true" style="flex: none"><circle cx="12" cy="12" r="11" fill="#0b3a5b" stroke="#0b3a5b" stroke-width="1"></circle><path d="${E(G(s0,"venuesIcon"))}" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"></path></svg></button>
+</div>
+${G(s0,"venuesOpen")?`
+<p style="margin: 14px 0 0; background: #f2fbff; border-radius: 12px; padding: 12px 16px; font-size: 15px">千早スポーツフィールド、南長崎スポーツセンター、目白台運動公園 など。グラウンドの確保状況で変わるので、Instagramでお知らせします。</p>
+`:""}
+</div>
+</div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" style="background: #f2fbff; padding: clamp(64px,8vw,112px) max(5vw,16px)">
+<div style="max-width: 820px; margin: 0 auto">
+<div class="rv" style="text-align: center; margin-bottom: 24px">
+<p style="margin: 0 0 6px; font-family: Anton, sans-serif; font-size: 15px; letter-spacing: 0.18em; color: #3d8fc4">FAQ</p>
+<h2 style="margin: 0; font-size: clamp(26px,3vw,36px); font-weight: 900; display: inline-flex; align-items: center; gap: 14px">よくある質問<span class="bounce" style="display: inline-block"><img class="spin" src="img/ball2.webp" alt="" aria-hidden="true" style="display: block; width: clamp(40px,4vw,56px); height: auto"></span></h2>
+</div>
+${A(G(s0,"faqs")).map((v,i)=>{const s1=X(s0,{f:v,$index:i});return `
+<div style="background: #ffffff; border-radius: 16px; margin-bottom: 12px; padding: 0 20px; box-shadow: 0 6px 18px rgba(11,58,91,0.06)">
+<button type="button" data-h="${H(G(s1,"f.toggle"))}" aria-expanded="${E(G(s1,"f.openStr"))}" style="width: 100%; min-height: 60px; background: none; border: 0; padding: 14px 0; display: flex; justify-content: space-between; align-items: center; gap: 16px; font: inherit; font-weight: 700; font-size: 16px; color: #0b3a5b; text-align: left; cursor: pointer"><span>Q. ${E(G(s1,"f.q"))}</span><svg class="ic" width="38" height="38" viewBox="0 0 24 24" aria-hidden="true" style="flex: none"><circle cx="12" cy="12" r="11" fill="#0b3a5b" stroke="#0b3a5b" stroke-width="1"></circle><path d="${E(G(s1,"f.icon"))}" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"></path></svg></button>
+${G(s1,"f.open")?`<p style="margin: 0 0 18px; color: #2c4a60">${E(G(s1,"f.a"))}</p>`:""}
+</div>
+`}).join("")}
+</div>
+</section>
+
+<!-- JOIN -->
+<section id="join" style="position: relative; overflow: hidden; background: linear-gradient(180deg, #f2fbff 0%, #c9eefd 100%); padding: clamp(96px,12vw,180px) max(5vw,16px); text-align: center">
+<div class="plane" aria-hidden="true" style="position: absolute; z-index: 0; right: clamp(8px,6vw,120px); top: clamp(20px,10%,90px); width: clamp(90px,11vw,170px); pointer-events: none"><img src="img/plane.webp" alt="" style="display: block; width: 100%; height: auto; filter: drop-shadow(0 14px 14px rgba(11,58,91,0.14))"></div>
+<div class="rv" style="position: relative; z-index: 1; max-width: 760px; margin: 0 auto">
+<h2 style="margin: 0 0 12px; font-size: clamp(28px,4vw,48px); line-height: 1.25; font-weight: 900">まずは、朝練に。</h2>
+<p style="margin: 0 0 26px; font-size: 17px">参加の連絡はInstagramのDMへ。「参加したい」の一言でOKです。</p>
+<div style="display: flex; align-items: center; justify-content: center; gap: clamp(10px,2vw,20px); flex-wrap: wrap"><img class="kick" src="img/shoes.webp" alt="" aria-hidden="true" style="display: block; width: clamp(110px,12vw,170px); height: auto; filter: drop-shadow(0 10px 10px rgba(11,58,91,0.18))"><a class="bt" href="https://www.instagram.com/cruise.crews.sports.soccer/" style="background: linear-gradient(135deg, #e24350, #c21f2c); color: #ffffff; text-decoration: none; font-weight: 900; font-size: 18px; padding: 0 10px 0 34px; min-height: 64px; border-radius: 999px; display: inline-flex; align-items: center; gap: 16px; box-shadow: 0 14px 30px rgba(212,42,54,0.35)">InstagramでDMする<svg width="38" height="38" viewBox="0 0 24 24" aria-hidden="true" style="flex: none"><circle cx="12" cy="12" r="11" fill="none" stroke="#ffffff" stroke-opacity="0.7" stroke-width="1"></circle><path d="M7 12 H17 M13 8 L17 12 L13 16" stroke="#ffffff" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg></a></div>
+<p style="margin: 12px 0 0; font-size: 14px">@cruise.crews.sports.soccer</p>
+<p style="margin: 22px 0 0; font-size: 14px">ほかの窓口：<a href="https://www.net-menber.com/look/data/129096.html" style="font-weight: 700; padding: 8px 4px; display: inline-block">スポーツやろうよ！</a>／<a href="https://community.labola.jp/community/AY0K9ZAgje-Ra9RaO8G9" style="font-weight: 700; padding: 8px 4px; display: inline-block">LaBOLA</a></p>
+</div>
+</section>
+
+<a class="fab bt" href="https://www.instagram.com/cruise.crews.sports.soccer/" style="position: fixed; z-index: 40; right: clamp(12px,2vw,28px); bottom: clamp(12px,2vw,28px); display: flex; align-items: center; gap: 8px; background: #ffffff; color: #0b3a5b; text-decoration: none; font-weight: 900; font-size: 15px; padding: 6px 20px 6px 6px; border-radius: 999px; box-shadow: 0 12px 30px rgba(11,58,91,0.28); border: 1px solid #c9eefd"><img src="img/phone.webp" alt="" aria-hidden="true" style="width: 52px; height: auto; display: block">DMで参加する</a>
+<!-- FOOTER -->
+<footer style="background: #0b3a5b; color: #b9d3e6; padding: 36px max(5vw,16px)">
+<div style="max-width: 1160px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 16px 32px; justify-content: space-between; align-items: center">
+<div style="display: flex; align-items: center; gap: 14px">
+<img src="img/eagle_gold.webp" alt="" aria-hidden="true" style="width: 120px; height: auto; display: block">
+<div><div style="font-family: Anton, sans-serif; font-size: 20px; color: #ffffff">CRUISE×CREWS</div><div style="font-size: 13px">東京都新宿区を拠点に活動するサッカーチーム</div></div>
+</div>
+<a href="https://www.instagram.com/cruise.crews.sports.soccer/" style="color: #ffffff; font-size: 14px; padding: 10px 0">Instagram</a>
+<div style="width: 100%; display: flex; align-items: center; gap: 10px; font-size: 12px; border-top: 1px solid rgba(255,255,255,0.15); padding-top: 16px"><img src="img/icon.jpg" alt="クルーズの公式ロゴ" style="width: 32px; height: 32px; border-radius: 50%; object-fit: cover">© 2015–2026 Cruise×Crews</div>
+</div>
+</footer>
+
+<!-- LIGHTBOX -->
+${G(s0,"lb.show")?`
+<div role="dialog" aria-modal="true" aria-label="写真の拡大表示" style="position: fixed; inset: 0; z-index: 50; background: rgba(7,30,48,0.9); display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 20px; gap: 12px">
+<img src="${E(G(s0,"lb.src"))}" alt="${E(G(s0,"lb.cap"))}" style="max-width: min(92vw, 900px); max-height: 74vh; border-radius: 14px; object-fit: contain">
+<p style="margin: 0; color: #ffffff; font-size: 15px">${E(G(s0,"lb.cap"))}</p>
+<div style="display: flex; gap: 10px">
+<button type="button" data-h="${H(G(s0,"lb.prev"))}" style="font: inherit; font-weight: 700; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 2px solid #ffffff; background: none; color: #ffffff; cursor: pointer">前へ</button>
+<button type="button" data-h="${H(G(s0,"lb.close"))}" style="font: inherit; font-weight: 700; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 0; background: #ffffff; color: #0b3a5b; cursor: pointer">閉じる</button>
+<button type="button" data-h="${H(G(s0,"lb.next"))}" style="font: inherit; font-weight: 700; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 2px solid #ffffff; background: none; color: #ffffff; cursor: pointer">次へ</button>
+</div>
+</div>
+`:""}
+
+</div>
+`;
+  if(fi>=0){const el=root.querySelectorAll('[data-h]')[fi];if(el)el.focus({preventScroll:true});}
+}
+root.addEventListener('click',e=>{const t=e.target.closest('[data-h]');if(!t)return;const f=HS[+t.dataset.h];if(typeof f==='function'){f(e);}});
+draw();
+setTimeout(()=>document.documentElement.classList.add('ready'),4200);
+})();
+</script>
+</body>
+</html>
